@@ -2,7 +2,7 @@
 
 Project Akhir **Text Mining dan NLP** – Topik 1: *Sentiment Classification + Topic Modeling*.
 
-**Kelompok:** `[ISI NAMA KELOMPOK]`  |  **Dosen pengampu:** `[ISI NAMA DOSEN]`  |  **Semester Ganjil 2026/2027**
+**Kelompok:** 1  |  **Dosen pengampu:** Dr. Irene Realyta Halldy Trosi Tangkawarouw, ST., MISD.  |  **Semester Ganjil 2026/2027**
 
 | No | Nama Anggota | NIM |
 |---|---|---|
@@ -11,7 +11,7 @@ Project Akhir **Text Mining dan NLP** – Topik 1: *Sentiment Classification + T
 | 3 | Muh Reza Hanggara | 24210050 |
 | 4 | Okta Kobandaha | 23210006 |
 
-**Repository:** ``
+**Repository:** https://github.com/Lauma-Rizky/analisis-sentimen-gojek.git
 
 ## Ringkasan
 - **Data:** 850 ulasan Gojek → **654** ulasan setelah pembersihan (duplikat teks dibuang).
