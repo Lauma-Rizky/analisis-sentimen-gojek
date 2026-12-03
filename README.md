@@ -6,12 +6,12 @@ Project Akhir **Text Mining dan NLP** – Topik 1: *Sentiment Classification + T
 
 | No | Nama Anggota | NIM |
 |---|---|---|
-| 1 | `[ISI]` | `[ISI]` |
-| 2 | `[ISI]` | `[ISI]` |
-| 3 | `[ISI]` | `[ISI]` |
-| 4 | `[ISI jika ada]` | `[ISI]` |
+| 1 | Moh. Rizky Lauma | 24210126 |
+| 2 | Wanly Figel Taula | 23210122 |
+| 3 | Muh Reza Hanggara | 24210050 |
+| 4 | Okta Kobandaha | 23210006 |
 
-**Repository:** `[ISI TAUTAN GITHUB PUBLIC]`
+**Repository:** ``
 
 ## Ringkasan
 - **Data:** 850 ulasan Gojek → **654** ulasan setelah pembersihan (duplikat teks dibuang).
